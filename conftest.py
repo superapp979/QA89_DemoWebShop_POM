@@ -8,7 +8,6 @@ from pages.registration_page import RegistrationPage
 @pytest.fixture
 def driver():
     with webdriver.Chrome() as browser:
-        browser.implicitly_wait(10)
         yield browser
 
 
